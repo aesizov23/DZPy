@@ -1,0 +1,7 @@
+{"timestamp":"2026-12-19T10:00:00.000000+0000","event_type":"alert","src_ip":"203.0.113.10","dest_ip":"192.0.2.10","alert":{"signature":"ET SCAN Suspicious inbound activity CVE-2024-3094","severity":1,"metadata":{"cve":["CVE-2024-3094"]}}}
+{"timestamp":"2026-12-19T10:00:10.000000+0000","event_type":"alert","src_ip":"203.0.113.10","dest_ip":"192.0.2.10","alert":{"signature":"Repeated suspicious connection","severity":2}}
+{"timestamp":"2026-12-19T10:00:20.000000+0000","event_type":"alert","src_ip":"203.0.113.10","dest_ip":"192.0.2.10","alert":{"signature":"Suspicious HTTP/2 traffic CVE-2023-44487","severity":2,"metadata":{"cve":["CVE-2023-44487"]}}}
+{"timestamp":"2026-12-19T10:01:00.000000+0000","event_type":"dns","src_ip":"198.51.100.23","dns":{"rrname":"example.invalid","type":"A"}}
+{"timestamp":"2026-12-19T10:01:05.000000+0000","event_type":"dns","src_ip":"198.51.100.23","dns":{"rrname":"example.invalid","type":"A"}}
+{"timestamp":"2026-12-19T10:01:10.000000+0000","event_type":"dns","src_ip":"198.51.100.23","dns":{"rrname":"example.invalid","type":"A"}}
+{"timestamp":"2026-12-19T10:02:00.000000+0000","event_type":"flow","src_ip":"192.0.2.44","dest_ip":"192.0.2.1"}

@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-20T16:10:24.799021+00:00",
+  "sources": [
+    "Suricata JSON logs",
+    "локальный снимок threat-intel",
+    "VirusTotal API",
+    "Vulners API"
+  ],
+  "issues": [],
+  "threat_count": 2,
+  "threats": [
+    {
+      "ip": "198.51.100.23",
+      "event_count": 3,
+      "alert_count": 0,
+      "cves": [],
+      "cvss": 0.0,
+      "vt_malicious": 0,
+      "risk_score": 25.0,
+      "risk_level": "Низкий",
+      "signatures": [],
+      "vulnerability_title": "",
+      "sources": [
+        "Suricata logs",
+        "VirusTotal API"
+      ]
+    },
+    {
+      "ip": "203.0.113.10",
+      "event_count": 3,
+      "alert_count": 3,
+      "cves": [
+        "CVE-2023-44487",
+        "CVE-2024-3094"
+      ],
+      "cvss": 10.0,
+      "vt_malicious": 0,
+      "risk_score": 65.0,
+      "risk_level": "Высокий",
+      "signatures": [
+        "ET SCAN Suspicious inbound activity CVE-2024-3094",
+        "Repeated suspicious connection",
+        "Suspicious HTTP/2 traffic CVE-2023-44487"
+      ],
+      "vulnerability_title": "Демонстрационная критическая уязвимость XZ Utils",
+      "sources": [
+        "Suricata logs",
+        "local vulnerability snapshot",
+        "Vulners API",
+        "VirusTotal API"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "log_file": "sample_data/suricata/eve.json",
+  "intel_file": "sample_data/vulnerability_intel.json",
+  "output_dir": "reports",
+  "cvss_threshold": 7.0,
+  "frequency_threshold": 3,
+  "request_timeout": 8,
+  "vt_base_url": "https://www.virustotal.com/api/v3",
+  "vulners_url": "https://vulners.com/api/v3/search/lucene/"
+}
